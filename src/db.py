@@ -1,5 +1,3 @@
-"""Подключение к PostgreSQL, таблицы и сохранение данных."""
-
 import psycopg2
 
 from src.config import DB_CONFIG

@@ -1,5 +1,3 @@
-"""Точка входа: загрузка данных и отчёты."""
-
 import argparse
 import time
 

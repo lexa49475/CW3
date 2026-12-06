@@ -1,5 +1,3 @@
-"""Общие фикстуры для тестов."""
-
 from datetime import datetime, timezone
 
 import psycopg2

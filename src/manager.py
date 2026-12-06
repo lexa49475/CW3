@@ -1,5 +1,3 @@
-"""Класс DBManager с отчётами по базе данных."""
-
 import psycopg2
 from psycopg2.extras import RealDictCursor
 

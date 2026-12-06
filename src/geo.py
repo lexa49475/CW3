@@ -1,5 +1,3 @@
-"""Клиент Nominatim: координаты и bounding box страны."""
-
 import requests
 
 from src.config import NOMINATIM_URL, USER_AGENT

@@ -1,5 +1,3 @@
-"""Тесты DBManager."""
-
 from src.db import save_aircraft, save_country
 from src.manager import DBManager
 

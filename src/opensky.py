@@ -1,5 +1,3 @@
-"""Клиент OpenSky: самолёты в воздушном пространстве страны."""
-
 from datetime import datetime, timezone
 
 import requests

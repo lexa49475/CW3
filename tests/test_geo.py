@@ -1,5 +1,3 @@
-"""Тесты клиента Nominatim."""
-
 import pytest
 import requests
 import responses

@@ -1,5 +1,3 @@
-"""Тесты клиента OpenSky."""
-
 import pytest
 import requests
 import responses

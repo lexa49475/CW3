@@ -1,5 +1,3 @@
-"""Тесты сохранения данных."""
-
 from src.db import save_aircraft, save_country
 
 
