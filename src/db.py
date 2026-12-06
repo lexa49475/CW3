@@ -12,8 +12,7 @@ CREATE TABLE IF NOT EXISTS countries (
     bbox_min_lat DOUBLE PRECISION NOT NULL,
     bbox_max_lat DOUBLE PRECISION NOT NULL,
     bbox_min_lon DOUBLE PRECISION NOT NULL,
-    bbox_max_lon DOUBLE PRECISION NOT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    bbox_max_lon DOUBLE PRECISION NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS aircraft (
@@ -21,7 +20,7 @@ CREATE TABLE IF NOT EXISTS aircraft (
     icao24 TEXT NOT NULL,
     callsign TEXT,
     origin_country TEXT,
-    country_id INTEGER NOT NULL REFERENCES countries(id) ON DELETE CASCADE,
+    country_id INTEGER NOT NULL REFERENCES countries(id),
     longitude DOUBLE PRECISION,
     latitude DOUBLE PRECISION,
     baro_altitude DOUBLE PRECISION,
@@ -33,8 +32,7 @@ CREATE TABLE IF NOT EXISTS aircraft (
     squawk TEXT,
     spi BOOLEAN,
     position_source INTEGER,
-    snapshot_time TIMESTAMPTZ NOT NULL,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    snapshot_time TIMESTAMP NOT NULL,
     UNIQUE (icao24, country_id, snapshot_time)
 );
 """

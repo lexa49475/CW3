@@ -92,15 +92,14 @@ requirements.txt     зависимости
 ```sql
 countries (
     id, name, display_name, latitude, longitude,
-    bbox_min_lat, bbox_max_lat, bbox_min_lon, bbox_max_lon,
-    created_at
+    bbox_min_lat, bbox_max_lat, bbox_min_lon, bbox_max_lon
 )
 
 aircraft (
     id, icao24, callsign, origin_country, country_id,
     longitude, latitude, baro_altitude, geo_altitude,
     velocity, true_track, vertical_rate, on_ground,
-    squawk, spi, position_source, snapshot_time, created_at
+    squawk, spi, position_source, snapshot_time
 )
 ```
 
